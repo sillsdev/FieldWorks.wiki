@@ -11,7 +11,7 @@ Visual Studio 2010
 1. Setup team settings for FieldWorks development:  
 Select "Tools/Options"
     1. Environment/Import and Export Settings  
-        Check "Uset team settings file"  
+        Check "Use team settings file"  
         In the textbox below select file `$FWROOT\Bin\VS Addins\FwSettings2010.vssettings`
 2. ReSharper settings (if you have R# installed):  
 Select "Resharper/Options"
