@@ -21,12 +21,12 @@ This also includes an update mechanism - the first time you start Visual Studio 
 
 1. Setup team settings for FieldWorks development:  
 Select "Tools/Options"
-    1. Environment/Import and Export Settings  
+    * Environment/Import and Export Settings  
         Check "Use team settings file"  
         In the textbox below select file `$FWROOT\Bin\VS Addins\FwSettings2010.vssettings`
 2. ReSharper settings (if you have R# installed):  
 Select "Resharper/Options"
-    1. Languages/Common/Code Style Sharing  
+    * Languages/Common/Code Style Sharing  
        Check "Shared accross the team, per solution"
 
 ## Using shared settings for ReSharper ##
