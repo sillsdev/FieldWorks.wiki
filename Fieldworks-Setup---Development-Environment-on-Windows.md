@@ -30,9 +30,9 @@ Select "Resharper/Options"
        Check "Shared accross the team, per solution"
 
 ## Using shared settings for ReSharper ##
-You'll find a R# settings file in `$FWROOT\FW.6.0.ReSharper`. If you save your solution in VS as `$FWROOT\FW.sln` the shared settings will automatically be picked up.
+You'll find a R# settings file in `$FWROOT\FW.6.1.ReSharper` (and `$FWROOT\FW.6.0.ReSharper` for the older version of ReSharper). If you save your solution in VS as `$FWROOT\FW.sln` the shared settings will automatically be picked up.
 
-Alternatively you can copy the file and give it the same name as your solution with an extension of `.6.0.ReSharper`.
+Alternatively you can copy the file and give it the same name as your solution with an extension of `.6.1.ReSharper`.
 
 Or you can import the settings (select "Resharper/Options", Languages/Common/Code Style Sharing, Import button).
 
