@@ -1,6 +1,20 @@
 The FieldWorks project consists of several git repos. To make setup easier we created several scripts in the fwmeta.git repo.
 
 # Requirements
+The following tools are required for FieldWorks development:
+* git
+* git-flow
+
+## Linux
+Please install a recent version of git (> 1.7.4) with your package manager.
+
+You can use your package manager to install git-flow as well if a package is provided. Otherwise you might be able to download the Precise package if you're on Ubuntu/Debian. Or you can follow the instructions on the [gitflow wiki](https://github.com/nvie/gitflow/wiki/Installation).
+
+## Windows
+### Installation of Git
+Download and install the latest version of [msysgit](http://code.google.com/p/msysgit/downloads/list) including the git-cheetah extension.
+
+### Installation of git-flow
 
 # Getting the git repos
 
