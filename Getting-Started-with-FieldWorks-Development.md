@@ -6,9 +6,9 @@ The following tools are required for FieldWorks development:
 * git-flow
 
 ## Linux
-Please install a recent version of git (> 1.7.4) with your package manager.
+Please install a recent version of **git** (> 1.7.4) with your package manager.
 
-You can use your package manager to install git-flow as well if a package is provided. Otherwise you might be able to download the Precise package if you're on Ubuntu/Debian. Or you can follow the instructions on the [gitflow wiki](https://github.com/nvie/gitflow/wiki/Installation).
+You can use your package manager to install **git-flow** as well if a package is provided. Otherwise you might be able to download the Precise package if you're on Ubuntu/Debian. Or you can follow the instructions on the [gitflow wiki](https://github.com/nvie/gitflow/wiki/Installation).
 
 ## Windows
 ### Installation of Git
