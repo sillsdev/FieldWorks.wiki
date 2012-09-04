@@ -1,4 +1,4 @@
-# FieldWorks Setup for Development #
+# Setup Visual Studio for FieldWorks Development #
 # Environment on Windows #
 
 `$FWROOT` in the text below simply stands for the root directory of the FieldWorks source tree.
