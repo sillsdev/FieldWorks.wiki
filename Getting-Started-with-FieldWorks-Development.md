@@ -12,16 +12,16 @@ You can use your package manager to install **git-flow** as well if a package is
 
 ## Windows
 ### Installation of Git
-Download and install the latest version of [msysgit](http://code.google.com/p/msysgit/downloads/list) including the git-cheetah extension (in "Select Components" dialog select _Windows Explorer integration/Advanced context menu (git-cheetah plugin)_).
+Download and install the latest version of [msysgit](http://code.google.com/p/msysgit/downloads/list) including the git-cheetah extension (in "Select Components" dialog select **"Windows Explorer integration"/"Advanced context menu (git-cheetah plugin)"**).
 
 On the dialog "Adjusting your PATH environment" you can select any option you want - "Use Git Bash only" is sufficient unless you want to run git commands from the windows command prompt.
 
-On the dialog "Configuring the line ending conversions" select **Checkout Windows-style, commit Unix-style line endings**.
+On the dialog "Configuring the line ending conversions" select **"Checkout Windows-style, commit Unix-style line endings"**.
 
 
 ### Installation of git-flow
 
-Download the zip file and extract it into C:\Program Files\Git.
+Download the [zip file](https://github.com/downloads/sillsdev/fwmeta/git-flow.zip) and extract it into C:\Program Files\Git.
 
 Alternatively you can follow the instructions for msysgit on the [git-flow wiki](https://github.com/nvie/gitflow/wiki/Windows).
 
